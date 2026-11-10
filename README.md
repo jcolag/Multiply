@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2016 John Colagioia <john@colagioia.net>
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Multiply
 A simple multiplication-based multiplication puzzle.
 
